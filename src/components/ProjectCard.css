@@ -1,0 +1,68 @@
+.project-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 16px;
+  padding: 24px;
+  margin: 16px 0;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.project-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.project-card > p {
+  font-size: 15px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.project-details {
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-left: 4px solid rgba(255, 255, 255, 0.6);
+}
+
+.project-card button {
+  margin-top: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.project-card button:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.project-list {
+  max-width: 600px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
